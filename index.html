@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NK DONO - PROJECT</title>
+    <style>
+        body {
+            background-color: #050505;
+            color: #e0e0e0;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Moldura do Painel */
+        .container {
+            width: 320px;
+            background: #111;
+            border: 2px solid #ff0000; /* Cor de destaque (Vermelho) */
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* Nome do App */
+        .title-bar {
+            background: #ff0000;
+            color: #000;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+        }
+
+        .menu-content {
+            padding: 15px;
+        }
+
+        /* Estilo dos itens */
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            padding: 8px;
+            border-bottom: 1px solid #222;
+        }
+
+        .menu-item:hover {
+            background: #1a1a1a;
+        }
+
+        /* Botão On/Off */
+        .toggle-btn {
+            appearance: none;
+            width: 40px;
+            height: 20px;
+            background: #333;
+            border-radius: 10px;
+            position: relative;
+            cursor: pointer;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .toggle-btn:checked {
+            background: #ff0000;
+        }
+
+        .toggle-btn::before {
+            content: '';
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            background: #fff;
+            border-radius: 50%;
+            top: 2px;
+            left: 2px;
+            transition: 0.3s;
+        }
+
+        .toggle-btn:checked::before {
+            left: 22px;
+        }
+
+        .footer {
+            padding: 10px;
+            text-align: center;
+            font-size: 0.7rem;
+            color: #555;
+            background: #0a0a0a;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="title-bar">NK DONO</div>
+    
+    <div class="menu-content">
+        <div class="menu-item">
+            <span>ESP CAIXA</span>
+            <input type="checkbox" class="toggle-btn">
+        </div>
+        <div class="menu-item">
+            <span>ESP ESQUELETO</span>
+            <input type="checkbox" class="toggle-btn">
+        </div>
+        <div class="menu-item">
+            <span>AUTO HS 98%</span>
+            <input type="checkbox" class="toggle-btn">
+        </div>
+        <div class="menu-item">
+            <span>ANT BAN</span>
+            <input type="checkbox" class="toggle-btn" checked>
+        </div>
+    </div>
+
+    <div class="footer">PROTECTION ACTIVE v1.0</div>
+</div>
+
+</body>
+</html>
